@@ -1129,6 +1129,7 @@ has@^1.0.3:
 "hexo-asset-image@git+https://github.com/CodeFalling/hexo-asset-image.git":
   version "0.0.5"
   resolved "git+ssh://git@github.com/CodeFalling/hexo-asset-image.git#3c114cf0c0343ab28469635085b225fcae7fb9d3"
+  integrity sha512-cd8XXoVAxqM18zZ5ddXv1vSosp3NlqCfWoBKd1yJd6+ZHWt5hH99M09QXpH2L3lwd2yWzyIOZEpufJ/k5A5ACA==
   dependencies:
     cheerio "^0.19.0"
     entities "^1.1.2"
