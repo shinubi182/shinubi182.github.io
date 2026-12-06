@@ -561,6 +561,11 @@ animate.css@3.1.1:
   resolved "https://registry.npmmirror.com/animate.css/-/animate.css-3.1.1.tgz"
   integrity sha512-tvsK8x2vQLIcHpxy/KjmGx7MtlQ5BZsuiBDmrty7TvRF3mGVhhG2Nuue2DN6fXBfqIKw7i1SKQ4Cuk2ReojNHQ==
 
+animejs@^3.2.1:
+  version "3.2.1"
+  resolved "https://registry.npmmirror.com/animejs/-/animejs-3.2.1.tgz"
+  integrity sha512-sWno3ugFryK5nhiDm/2BKeFCpZv7vzerWUcUPyAZLDhMek3+S/p418ldZJbJXo5ZUOpfm2kP2XRO4NJcULMy9A==
+
 ansi-regex@^2.0.0:
   version "2.1.1"
   resolved "https://registry.npmjs.org/ansi-regex/-/ansi-regex-2.1.1.tgz"
