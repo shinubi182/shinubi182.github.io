@@ -12,6 +12,7 @@
     "version": "6.2.0"
   },
   "dependencies": {
+    "@next-theme/plugins": "^8.29.1",
     "dplayer": "^1.26.0",
     "hexo": "^6.2.0",
     "hexo-asset-image": "git+https://github.com/CodeFalling/hexo-asset-image.git",

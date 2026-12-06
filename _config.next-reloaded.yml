@@ -1,0 +1,14 @@
+# 主题 next-reloaded 的覆盖配置（Hexo 会自动与本主题 _config.yml 合并）
+
+# 开启 Mermaid 流程图
+mermaid:
+  enable: true
+  theme:
+    light: default
+    dark: dark
+
+vendors:
+  # 第三方脚本全部走本地文件，不用 cdnjs / jsdelivr（国内访问不通）
+  plugins: local
+  # mermaid 使用仓库内自托管文件
+  mermaid: /lib/mermaid/mermaid.min.js
